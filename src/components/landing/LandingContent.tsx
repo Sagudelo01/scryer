@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Logo, LogoMark } from "@/components/brand/Logo";
 import { useLanguage } from "@/components/i18n/LanguageProvider";
@@ -25,7 +26,7 @@ export function LandingContent() {
           <LanguageToggle />
           <Link
             href="/draft"
-            className="border-gold/60 bg-surface text-gold hover:border-gold hover:bg-surface-2 rounded-md border px-4 py-2 text-sm font-semibold tracking-wide transition-colors"
+            className="border-gold/60 bg-surface text-gold hover:border-gold hover:bg-surface-2 hidden rounded-md border px-4 py-2 text-sm font-semibold tracking-wide whitespace-nowrap transition-colors sm:inline-flex"
           >
             {t("openDraft")}
           </Link>
@@ -50,21 +51,56 @@ export function LandingContent() {
           <p className="text-ink-dim mt-6 max-w-2xl text-lg">{t("heroBody")}</p>
           <div className="mt-9 flex w-full flex-col items-center gap-4">
             <OnlineEntry />
-            <div className="flex flex-wrap items-center justify-center gap-3">
+            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm">
               <Link
                 href="/draft"
-                className="border-line bg-surface text-ink hover:border-ink-faint hover:bg-surface-2 rounded-md border px-6 py-3 text-base font-medium transition-colors"
+                className="text-ink-dim hover:text-ink underline-offset-4 transition-colors hover:underline"
               >
                 {t("localDraft")}
               </Link>
               <a
                 href="#how-it-works"
-                className="border-line bg-surface text-ink-dim hover:border-ink-faint hover:text-ink rounded-md border px-6 py-3 text-base font-medium transition-colors"
+                className="text-ink-dim hover:text-ink underline-offset-4 transition-colors hover:underline"
               >
                 {t("howItWorks")}
               </a>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Product preview */}
+      <section className="mx-auto max-w-5xl px-6 pb-20">
+        <h2 className="font-display text-gold-bright mb-6 text-center text-2xl font-bold">
+          {t("previewTitle")}
+        </h2>
+        <div className="flex flex-col gap-6">
+          <figure className="border-line bg-surface overflow-hidden rounded-xl border shadow-[0_24px_60px_-24px_rgba(0,0,0,0.8)]">
+            <Image
+              src="/previews/draft.png"
+              alt="Scryer draft room"
+              width={2880}
+              height={2000}
+              sizes="(max-width: 1024px) 100vw, 1024px"
+              className="h-auto w-full"
+            />
+            <figcaption className="text-ink-dim border-line border-t px-4 py-3 text-center text-sm">
+              {t("previewDraft")}
+            </figcaption>
+          </figure>
+          <figure className="border-line bg-surface overflow-hidden rounded-xl border shadow-[0_24px_60px_-24px_rgba(0,0,0,0.8)]">
+            <Image
+              src="/previews/scouting.png"
+              alt="Scryer rival scouting"
+              width={2880}
+              height={2000}
+              sizes="(max-width: 1024px) 100vw, 1024px"
+              className="h-auto w-full"
+            />
+            <figcaption className="text-ink-dim border-line border-t px-4 py-3 text-center text-sm">
+              {t("previewScouting")}
+            </figcaption>
+          </figure>
         </div>
       </section>
 

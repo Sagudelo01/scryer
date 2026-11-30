@@ -18,7 +18,7 @@ export function BansRow({ version, championsById, getAssignment, isActiveSlot }:
   const { t } = useLanguage();
   return (
     <div
-      className="hex-panel hex-clip flex items-center justify-between gap-3 rounded-md px-3 py-2.5 sm:px-4"
+      className="hex-panel hex-clip flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-md px-3 py-2.5 sm:flex-nowrap sm:justify-between sm:px-4"
       role="group"
       aria-label={t("bansLabel")}
     >

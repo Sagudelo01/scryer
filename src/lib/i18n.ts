@@ -76,6 +76,9 @@ const en = {
   role_Support: "Support",
 
   heroKicker: "Fearless Draft · Live Scouting",
+  previewTitle: "See it in action",
+  previewDraft: "The draft room: ban/pick order, live Fearless locks and the champion pool.",
+  previewScouting: "Scout a rival's champion pool and flag ban targets in one click.",
   heroTitleA: "See the draft",
   heroTitleB: "before it happens",
   heroBody:
@@ -221,6 +224,10 @@ const es: Dictionary = {
   role_Support: "Soporte",
 
   heroKicker: "Fearless Draft · Scouting en vivo",
+  previewTitle: "Míralo en acción",
+  previewDraft:
+    "La sala de draft: orden de bans/picks, bloqueos Fearless en vivo y el pool de campeones.",
+  previewScouting: "Analiza el pool de un rival y marca objetivos de ban en un clic.",
   heroTitleA: "Ve el draft",
   heroTitleB: "antes de que ocurra",
   heroBody:
