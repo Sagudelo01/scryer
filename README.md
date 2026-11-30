@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/Sagudelo01/scryer/actions/workflows/ci.yml/badge.svg)](https://github.com/Sagudelo01/scryer/actions/workflows/ci.yml)
 
+Live demo: [scryer-three.vercel.app](https://scryer-three.vercel.app)
+
 Scryer is a Fearless Draft tool for the amateur competitive League of Legends
 scene. It gives community tournaments, scrim teams and aspiring coaches a
 pro-style draft room: draft a full best-of series in one place with the Fearless
@@ -43,9 +45,9 @@ behind the project: reading the draft before it happens.
 
 ![Landing](docs/landing.png)
 
-![Local draft board](docs/draft-board.png)
+![Champion-select draft room](docs/draft.png)
 
-![Live room with both captains](docs/live-room.png)
+![Live room](docs/live-room.png)
 
 ![Rival scouting](docs/scouting.png)
 
